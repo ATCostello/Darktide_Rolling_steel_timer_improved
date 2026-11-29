@@ -8,5 +8,7 @@ return {
 			mod_localization = "train_timer/scripts/mods/train_timer/train_timer_localization",
 		})
 	end,
-	packages = {},
+	packages = {
+		"packages/ui/hud/mission_objective_feed/mission_objective_feed",
+	},
 }
