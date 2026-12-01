@@ -1,5 +1,8 @@
 local mod = get_mod("train_timer")
 
+local hold_packages = mod:io_dofile("train_timer/scripts/mods/train_timer/utils/package_hold")
+hold_packages()
+
 local HudElementMissionObjectiveFeed =
 	require("scripts/ui/hud/elements/mission_objective_feed/hud_element_mission_objective_feed")
 local HudElementMissionObjectiveFeedSettings =
